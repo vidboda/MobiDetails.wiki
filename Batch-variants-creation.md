@@ -22,7 +22,15 @@ It is able to handle a text file containing variants to create in MobiDetails, o
 
 ``NM_206933.2:c.2276G>T``
 
-``RefSeq_accession_number.version:hgvs_cDNA_nomenclature``
+``RefSeq_accession_number.version:hgvs_cDNA_nomenclature;hgnc_gene_name``
+
+Or
+
+``NC_000001.11:g.40817273T>G``
+
+``NCBI_chromosome:g.hgvs_genomic_nomenclature``
+
+Only one type of format per file can be used.
 
 The RefSeq accession number and versions must match those in MobiDetails.
 
@@ -34,9 +42,10 @@ Create yourself an account at [MobiDetails](https://mobidetails.iurc.montp.inser
 
 You can also choose the server to which the request is being done, in case you have an running instance of MobiDetails (Default: https://mobidetails.iurc.montp.inserm.fr/MD/).
 
+Please use the format option if you submit a file using genomic nomenclature.
 
 ```bash
 
-python3 create_vars_batch.py -l </path/to/variants/list/variants.txt> -k <api_key> [ -u <https://your.mobidetails.instance/> ]
+python3 create_vars_batch.py -l </path/to/variants/list/variants.txt> -k <api_key> [ -u <https://your.mobidetails.instance/>  -f <genomic> ]
 
 ```
