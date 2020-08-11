@@ -22,13 +22,15 @@ It is able to handle a text file containing variants to create in MobiDetails, o
 
 ``NM_206933.2:c.2276G>T``
 
-``RefSeq_accession_number.version:hgvs_cDNA_nomenclature;hgnc_gene_name``
+``RefSeq_accession_number.version:hgvs_cDNA_nomenclature``
 
 Or
 
-``NC_000001.11:g.40817273T>G``
+``NC_000001.11:g.40817273T>G;KCNQ4``
 
-``NCBI_chromosome:g.hgvs_genomic_nomenclature``
+``NCBI_chromosome:g.hgvs_genomic_nomenclature;hgnc_gene_name``
+
+The latter format type MUST use hg38 coordinates.
 
 Only one type of format per file can be used.
 
