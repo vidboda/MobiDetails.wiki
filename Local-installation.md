@@ -8,7 +8,7 @@ This document describes local installation of MoibDetails. If you just want to *
 ## Installation requirements:
 
 * postgresql
-* the SQl scheme available upon request
+* the SQL scheme available upon request
 * python 3
 
 Many js libraries: 
