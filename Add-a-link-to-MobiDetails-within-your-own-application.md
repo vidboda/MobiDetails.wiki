@@ -67,7 +67,7 @@ Otherwise, you can get a unique API key for your app, and just use the POST meth
 
 This method can be done live with a javascript snippet and an AJAX query to the Mobidetails server, but requires 2 steps:
 
-#### get the MobiDetails URL of your annotated variant
+1. Get the MobiDetails URL of your annotated variant
 
 Using AJAX and for example, [JQuery](https://jquery.com/), you can easily set up a function that will launch the annotation process and get back the id of your variants:
 
@@ -104,7 +104,7 @@ If an error occurs, you would receive this type of object:
 }
 ```
 
-#### redirect to the variant URL
+2. Redirect to the variant URL
 
 You can complete your javascript function with something like this:
 
