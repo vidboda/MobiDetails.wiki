@@ -2,7 +2,7 @@
 
 ## Warning:
 
-This document describes local installation of MoibDetails. If you just want to **use** MobiDetails, go [there](https://mobidetails.iurc.montp.inserm.fr/MD/).
+This document describes local installation of MobiDetails. If you just want to **use** MobiDetails, go [there](https://mobidetails.iurc.montp.inserm.fr/MD/).
 
 
 ## Installation requirements:
