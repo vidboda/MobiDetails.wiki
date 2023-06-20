@@ -8,26 +8,134 @@ Just contact us and we'll set up a proper plan.
 
 # Technical aspects
 
-## Common parameters
+## Common parameters to all 4 endpoints (see below)
 
-### API key
+### API key - mandatory
 
 To generate new annotations, MobiDetails requires a valid API key. This will ensure that distant annotation requests are handled by registered users, and that a random bot won't bother us, at least not this way.
 
-### Caller
+### Caller - optional, default "browser"
 
 Another parameter used by all endpoints is the "caller", being either "browser" or "cli" (default: "browser").
 
-When an endpoint is called in "cli" mode, it will return a JSON object, while otherwise it will return a web page.
+When an endpoint is called in "cli" mode, it will return a JSON object (described in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/), while otherwise it will return a web page.
 
 ## Endpoints
 
 As can be seen in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/), there are 4 endpoints that are able to trigger the annotation process:
 
-* /api/variant/create (using HGVS expressions of type NM_005422.4:c.5040G>T) - this one will be used in the examples
-* /api/variant/create_g (using 2 paramaters, an HGVS expression of type NC_000001.11:g.40817273T>G and an HGNC gene symbol, e.g. KCNQ4)
-* /api/variant/create_rs (using the dbSNP identifier (rsid))
-* /api/variant/create_vcf_str (using pseudo-VCF expressions of type 1-216247118-C-A and a genome version (default hg38)
+<table>
+    <thead>
+        <tr>
+            <th colspan=5>/api/variant/create</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required</th>
+            <th>Default if optional</th>
+            <th>Example value</th>
+        </tr>
+        <tr>
+            <td>variant_chgvs</td>
+            <td>HGVS transcript description</td>
+            <td>Y</td>
+            <td>-</td>
+            <<td>NM_005422.4:c.5040G>T</td>
+        </tr>
+        <tr>
+            <th colspan=5>/api/variant/create_g</td>
+        </tr>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required</th>
+            <th>Default if optional</th>
+            <th>Example value</th>
+        </tr>
+        <tr>
+            <td>variant_ghgvs</td>
+            <td>HGVS strict genomic description</td>
+            <td>Y</td>
+            <td>-</td>
+            <td>NC_000001.11:g.40817273T>G</td>
+        </tr>
+        <tr>
+            <td>gene_hgnc</td>
+            <td>HGNC gene symbol</td>
+            <td>Y</td>
+            <td>-</td>
+            <td>KCNQ4</td>
+        </tr>
+        <tr>
+            <th colspan=5>/api/variant/create_rs</td>
+        </tr>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required</th>
+            <th>Default if optional</th>
+            <th>Example value</th>
+        </tr>
+        <tr>
+            <td>rs_id</td>
+            <td>dbSNP identifier</td>
+            <td>Y</td>
+            <td>-</td>
+            <td>rs9919552</td>
+        </tr>
+        <tr>
+            <th colspan=5>/api/variant/create_vcf_str</td>
+        </tr>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required</th>
+            <th>Default if optional</th>
+            <th>Example value</th>
+        </tr>
+        <tr>
+            <td>genome_version</td>
+            <td>Genome version, accepted "hg19", "hg38", "GRCh37" or "GRCh38"</td>
+            <td>N</td>
+            <td>hg38</td>
+            <td>hg38</td>
+        </tr>
+        <tr>
+            <td>vcf_str</td>
+            <td>Pseudo-VCF nomenclature, separators can be '-', ':' or '_' (can be mixed)</td>
+            <td>Y</td>
+            <td>-</td>
+            <td>1-216247118-C-A</td>
+        </tr>
+        <tr>
+            <th colspan=5>Common parameters to all 4 endpoints</td>
+        </tr>
+        <tr>
+            <th>Parameter</th>
+            <th>Description</th>
+            <th>Required</th>
+            <th>Default if optional</th>
+            <th>Example value</th>
+        </tr>
+        <tr>
+            <td>api_key</td>
+            <td>API key - obtained from the user profile page</td>
+            <td>Y</td>
+            <td>-</td>
+            <td>xgAdhlf7....bdez75N</td>
+        </tr>
+        <tr>
+            <td>caller</td>
+            <td>MD API calling mode</td>
+            <td>N</td>
+            <td>browser</td>
+            <td>When an endpoint is called in "cli" mode, returns JSON object (described in the <a href="https://mobidetails.iurc.montp.inserm.fr/MDAPI/" target="_blank">Swagger MobiDetails page</a>), otherwise returns a web page</td>
+        </tr>
+    </tbody>
+</table>
 
 You are free to choose the endpoint that suits your needs, given that the faster one is the /api/variant/create endpoint and the slower one, the /api/variant/create_rs endpoint.
 
