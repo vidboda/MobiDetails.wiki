@@ -18,7 +18,7 @@ To generate new annotations, MobiDetails requires a valid API key. This will ens
 
 Another parameter used by all endpoints is the "caller", being either "browser" or "cli" (default: "browser").
 
-When an endpoint is called in "cli" mode, it will return a JSON object (described in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/), while otherwise it will return a web page.
+When an endpoint is called in "cli" mode, it will return a JSON object (described in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/)), while otherwise it will return a web page.
 
 ## Endpoints
 
