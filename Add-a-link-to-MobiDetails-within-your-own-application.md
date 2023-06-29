@@ -4,7 +4,7 @@ First, let's see what you must do if you represent a commercial company
 
 # Commercial entities
 
-Just contact us and we'll set up a proper plan.
+Just [contact us](mailto:mobidetails.iurc@gmail.com) and we'll set up a proper plan.
 
 # Technical aspects
 
