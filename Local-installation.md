@@ -10,6 +10,8 @@ This document describes local installation of MobiDetails. If you just want to *
 * postgresql
 * the SQL scheme available upon request
 * python 3
+* libsas12-dev and gcc are required ofr the python-ldap package
+* it is strongly recommended to use a WSGI server instaed of the built-in Flask server when the app is successfully deployed.
 
 Many js libraries: 
 
