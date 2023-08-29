@@ -17,22 +17,36 @@ Many js libraries:
 * jquery-ui
 * dataTables
 * buttons.dataTables
-* jspdf
+* pdfmake
 * jszip
+* chart
+* igv
+* sweetalert2
 
 Many bioinformatics resources files:
 
-* CADD
-* clinpred
-* clinvar
+
+* AbSplice (precomputed dataset)
+* CADD (precomputed indels and SNVs datasets)
+* SPiP (cloned from git + folder to store the results)
+* VariantValidator folder to store VV json gene files
+* clingen folder to stores clingen jsons
+* clinpred (precomputed dataset)
+* clinvar folder to store ClinVar VCFs
 * dbMTS
 * dbNSFP
 * dbscSNV custom usable with tabix
-* dbSNP custom usable with tabix
-* reference genome (2bit format)
-* gnomAD v2 & v3
-* a text file describing LOVD instances available upon request
-* a JSON file for LOVD export available upon request
-* maxentscan perl files and splice models
-* Mistic
-* spliceAI
+* dbsnp custom usable with tabix
+* episign custom VCF
+* reference genomes (2bit format and compressed fasta + fai and gzi indexes)
+* gnomad v2 & v3 (from ANNOVAR)
+* hgnc (hgnc_complete_set.txt)
+* lovd: a text file describing LOVD instances available upon request and a JSON file for LOVD export available upon request
+* mane (MANE.GRCh38.v1.0.refseq.bb)
+* maxentscan (perl scripts)
+* metadome folder to store json files
+* mistic (precomputed GRCh37 and GRCh38)
+* oncokb (cancerGeneList_20221213.tsv)
+* revel (revel_hg19_1.3.txt.gz and revel_hg19_1.3.txt.gz)
+* spliceai (precomputed datasets + folder to store results)
+* uniprot (gff files for human proteins)
