@@ -51,3 +51,57 @@ Many bioinformatics resources files:
 * revel (revel_hg19_1.3.txt.gz and revel_hg19_1.3.txt.gz)
 * spliceai (precomputed datasets + folder to store results)
 * uniprot (gff files for human proteins)
+
+## The data folder
+
+Under the MobidetailsApp/static folder must be present a "resources" folder (can be a symbolic link), which structure must be the following (only folders are shown):
+
+```bash
+├── AbSplice
+│   └── AbSplice_DNA_hg38_snvs_high_scoresv3
+│       └── score_cutoff=0.01
+├── CADD
+│   └── hg38
+│       └── v1.6
+├── SPiP
+│   └── cache
+├── VariantValidator
+│   └── genes
+├── clingen
+├── clinpred
+├── clinvar
+│   ├── hg19
+│   └── hg38
+├── dbMTS
+│   └── v1.0
+├── dbNSFP
+│   └── v4_3
+├── dbscSNV
+│   ├── hg19
+│   └── hg38
+├── dbsnp
+│   └── hg38
+│       └── v156
+├── episign
+│   └── hg38
+├── genome
+│   └── hg19
+├── gnomad
+├── hgnc
+├── lovd
+├── mane
+├── maxentscan
+│   └── splicemodels
+├── metadome
+│   └── v1
+├── mistic
+├── oncokb
+├── revel
+├── spliceai
+│   ├── hg19
+│   ├── hg38
+│   ├── positions
+│   ├── transcripts
+│   └── variants
+└── uniprot
+```
