@@ -42,7 +42,6 @@ Many bioinformatics resources files:
 * episign custom VCF
 * reference genomes (2bit format and compressed fasta + fai and gzi indexes)
 * gnomad v2 & v3 (from ANNOVAR)
-* hgnc (hgnc_complete_set.txt)
 * lovd: a text file describing LOVD instances available upon request and a JSON file for LOVD export available upon request
 * mane (MANE.GRCh38.v1.0.refseq.bb)
 * maxentscan (perl scripts)
