@@ -54,6 +54,8 @@ Many bioinformatics resources files:
 
 ## The data folder
 
+20230830
+
 Under the MobidetailsApp/static folder must be present a "resources" folder (can be a symbolic link), which structure must be the following (only folders are shown):
 
 ```bash
