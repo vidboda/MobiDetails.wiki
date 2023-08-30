@@ -44,7 +44,7 @@ Many bioinformatics resources files:
 * gnomad v2 & v3 (from ANNOVAR)
 * lovd: a text file describing LOVD instances available upon request and a JSON file for LOVD export available upon request
 * mane (MANE.GRCh38.v1.0.refseq.bb)
-* maxentscan (perl scripts)
+* maxentscan (perl scripts and models)
 * metadome folder to store json files
 * mistic (precomputed GRCh37 and GRCh38)
 * oncokb (cancerGeneList_20221213.tsv)
