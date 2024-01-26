@@ -147,7 +147,7 @@ You might want to read the following to chose the proper method for your needs.
 
 ### GET method
 
-The easier method: you just need to build a link with the variant you want to annotate, and it will work as is.
+The easy method: you just need to build a link with the variant you want to annotate, and it will work as is.
 
 For example:
 
