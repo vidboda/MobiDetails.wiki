@@ -270,7 +270,7 @@ function redirect_mobidetails(variant_hgvs_c) {
 
 ## Live test
 
-You can test this method live using the following [JSFiddle](https://jsfiddle.net/vidboda/ftze90vh/2/). Don't forget to add your API key in the javascript function!
+You can test this method live using the following [JSFiddle](https://jsfiddle.net/vidboda/4ws05nzL/1/). Don't forget to add your API key in the javascript function!
 
 
 
