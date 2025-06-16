@@ -4,7 +4,7 @@ First, let's see what you must do if you represent a commercial company
 
 # Commercial entities
 
-Just [contact us](mailto:mobidetails.iurc@gmail.com) and we'll set up a proper plan.
+Just [contact us](mailto:mobidetails@chu-montpellier.fr) and we'll set up a proper plan.
 
 # Technical aspects
 
@@ -18,11 +18,11 @@ To generate new annotations, MobiDetails requires a valid API key. This will ens
 
 Another parameter used by all endpoints is the "caller", being either "browser" or "cli" (default: "browser").
 
-When an endpoint is called in "cli" mode, it will return a JSON object (described in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/)), while otherwise it will return a web page.
+When an endpoint is called in "cli" mode, it will return a JSON object (described in the [Swagger MobiDetails page](https://mobidetails.chu-montpellier.fr/MDAPI/)), while otherwise it will return a web page.
 
 ## Endpoints
 
-As can be seen in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.inserm.fr/MDAPI/), there are 4 endpoints that are able to trigger the annotation process:
+As can be seen in the [Swagger MobiDetails page](https://mobidetails.chu-montpellier.fr/MDAPI/), there are 4 endpoints that are able to trigger the annotation process:
 
 <table>
     <thead>
@@ -132,7 +132,7 @@ As can be seen in the [Swagger MobiDetails page](https://mobidetails.iurc.montp.
             <td>MD API calling mode</td>
             <td>N</td>
             <td>browser</td>
-            <td>When an endpoint is called in "cli" mode, returns JSON object (described in the <a href="https://mobidetails.iurc.montp.inserm.fr/MDAPI/" target="_blank">Swagger MobiDetails page</a>), otherwise returns a web page</td>
+            <td>When an endpoint is called in "cli" mode, returns JSON object (described in the <a href="https://mobidetails.chu-montpellier.fr/MDAPI/" target="_blank">Swagger MobiDetails page</a>), otherwise returns a web page</td>
         </tr>
     </tbody>
 </table>
@@ -152,7 +152,7 @@ The easy method: you just need to build a link with the variant you want to anno
 For example:
 
 ```
-<a href="https://mobidetails.iurc.montp.inserm.fr/MD/api/variant/create?variant_chgvs=NM_001429.4:c.3069A>G&caller=browser&api_key=YOUR_API_KEY" target="_blank">MD link</a></li>
+<a href="https://mobidetails.chu-montpellier.fr/api/variant/create?variant_chgvs=NM_001429.4:c.3069A>G&caller=browser&api_key=YOUR_API_KEY" target="_blank">MD link</a></li>
 ```
 
 Note: the API key is a fake one ;-)
@@ -160,7 +160,7 @@ Note: the API key is a fake one ;-)
 As the caller used by default is "browser", you don't really need this parameter:
 
 ```
-<a href="https://mobidetails.iurc.montp.inserm.fr/MD/api/variant/create?variant_chgvs=NM_001429.4:c.3069A>G&api_key=YOUR_API_KEY" target="_blank">MD link</a></li>
+<a href="https:///mobidetails.chu-montpellier.fr/api/variant/create?variant_chgvs=NM_001429.4:c.3069A>G&api_key=YOUR_API_KEY" target="_blank">MD link</a></li>
 ```
 
 **Severe drawback:**
@@ -182,7 +182,7 @@ Using AJAX and for example, [JQuery](https://jquery.com/), you can easily set up
 ```
 $.ajax({
     type: 'POST',
-    url: 'https://mobidetails.iurc.montp.inserm.fr/MD/api/variant/create',
+    url: 'https://mobidetails.chu-montpellier.fr/api/variant/create',
     data: {
         variant_chgvs: encodeURIComponent('NM_001429.4:c.3069A>G'),
         caller: 'cli',
@@ -198,7 +198,7 @@ This object looks like:
 ```
 {
   "mobidetails_id": 371078,
-  "url": "https://mobidetails.iurc.montp.inserm.fr/MD/api/variant/371078/browser/"
+  "url": "https://mobidetails.chu-montpellier.fr/api/variant/371078/browser/"
 }
 ```
 
@@ -246,7 +246,7 @@ You're done!
 function redirect_mobidetails(variant_hgvs_c) {
     $.ajax({
         type: 'POST',
-        url: 'https://mobidetails.iurc.montp.inserm.fr/MD/api/variant/create',
+        url: 'https://mobidetails.chu-montpellier.fr/api/variant/create',
         data: {
             variant_chgvs: encodeURIComponent(variant_hgvs_c),
             caller: 'cli',
