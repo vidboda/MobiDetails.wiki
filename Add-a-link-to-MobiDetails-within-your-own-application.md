@@ -173,6 +173,8 @@ The API key will appear in the URL and in the source code of your HTML page.
 
 Otherwise, you can get a unique API key for your app, and just use the POST method described below. Or mix both your app's key and your user's key for those who have one. If you don't want to read all the details, a complete code snippet is shown at the bottom of the page.
 
+UPDATE 20250821: the preferential way to send API keys are now using headers instead of a single parameter. See the code below.
+
 This method can be done live with a javascript snippet and an AJAX query to the Mobidetails server, but requires 2 steps:
 
 1. Get the MobiDetails URL of your annotated variant
