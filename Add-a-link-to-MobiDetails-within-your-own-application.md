@@ -183,10 +183,10 @@ Using AJAX and for example, [JQuery](https://jquery.com/), you can easily set up
 $.ajax({
     type: 'POST',
     url: 'https://mobidetails.chu-montpellier.fr/api/variant/create',
+    headers: {'Authorization': 'Bearer YourAPIKeyHere'},
     data: {
         variant_chgvs: encodeURIComponent('NM_001429.4:c.3069A>G'),
-        caller: 'cli',
-        api_key: <user_md_api_key>
+        caller: 'cli'
     }
 }) 
 ```
@@ -247,10 +247,10 @@ function redirect_mobidetails(variant_hgvs_c) {
     $.ajax({
         type: 'POST',
         url: 'https://mobidetails.chu-montpellier.fr/api/variant/create',
+        headers: {'Authorization': 'Bearer YourAPIKeyHere'},
         data: {
             variant_chgvs: encodeURIComponent(variant_hgvs_c),
-            caller: 'cli',
-            api_key: 'your API key here'
+            caller: 'cli'
         }
     })
     .done(function(data) {
@@ -270,7 +270,7 @@ function redirect_mobidetails(variant_hgvs_c) {
 
 ## Live test
 
-You can test this method live using the following [JSFiddle](https://jsfiddle.net/vidboda/4ws05nzL/1/). Don't forget to add your API key in the javascript function!
+You can test this method live using the following [JSFiddle](https://jsfiddle.net/vidboda/h4pnyj89/1/). Don't forget to add your API key in the javascript function!
 
 
 
